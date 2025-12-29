@@ -8,7 +8,7 @@ const User = require("../models/user");
 const { validationResult } = require("express-validator/check");
 
 let transporter = nodemailer.createTransport({
-  host: "smtp-relay.brevo.com",
+  host: process.env.BREVO_HOST,
   port: 587,
   secure: false, // true for 465, false for other ports
   auth: {
