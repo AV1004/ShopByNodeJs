@@ -12,8 +12,8 @@ let transporter = nodemailer.createTransport({
   port: 587,
   secure: false, // true for 465, false for other ports
   auth: {
-    user: "71723c001@smtp-brevo.com", // generated ethereal user
-    pass: "xsmtpsib-48a4ee7becd1f4a4e475bf20fb6f16099a7b130aa99fa3213c1a132de8e7411d-3y1f3vTOyMHN6ejU", // generated ethereal password
+    user: process.env.BREVO_USER, // generated ethereal user
+    pass: process.env.BREVO_SMTP_KEY, // generated ethereal password
   },
 });
 
